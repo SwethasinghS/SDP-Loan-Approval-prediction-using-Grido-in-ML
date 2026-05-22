@@ -1,4 +1,4 @@
-name:Loan Approval CI Pipeline
+name: Loan Approval CI Pipeline
 
 on:
   push:
