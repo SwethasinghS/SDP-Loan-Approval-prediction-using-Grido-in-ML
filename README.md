@@ -17,7 +17,7 @@ This is am ML -Ops project done using Flask Application and ML model with predic
 
 # How to run the application
 
-py pip instal -r requirements.txt
+py pip install -r requirements.txt
 
 python app.py
 
